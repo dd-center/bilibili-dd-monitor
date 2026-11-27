@@ -1,8 +1,12 @@
+
 <h1 align="center">
   <a href="https://github.com/wdpm/bilibili-dd-monitor/">
     <img src="./images/banner.png" alt="bilibili-dd-monitor" width="1600">
   </a>
 </h1>
+
+> [!IMPORTANT]
+> 此仓库不再维护。如果未来还有机会，或许会使用 vibe coding 重塑一个全新的 UI 版本。
 
 <h4 align="center">专为DD设计的多屏直播观看工具</h4>
 
